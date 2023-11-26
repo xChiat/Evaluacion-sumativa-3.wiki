@@ -2,11 +2,11 @@ Con la llegada de los refuersos de la republica federal argentina,
 llego el comandante conscripto joakin coveñas, el cual su mision era 
 _dar apollo moral._
 
-blob:https://web.whatsapp.com/3cdce0b1-c4d0-4a48-a0da-8ff8a2de9bc1
+https://web.whatsapp.com/3cdce0b1-c4d0-4a48-a0da-8ff8a2de9bc1
 
 ## El Almuerso de los mil dias
 
-blob:https://web.whatsapp.com/22bb6633-ae9b-4a8e-933e-bbbeded86467
+https://web.whatsapp.com/22bb6633-ae9b-4a8e-933e-bbbeded86467
 
 _1945/13/nov_
 Las fuerzas conscriptas de la rama principal junto a los refuersos 
