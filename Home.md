@@ -7,6 +7,7 @@
 * que iso? levanto la pala
 _algunos expertos dicen que lo iso mal otros que lo iso bien_
 _pero en lo que todos coinciden es que levanto la pala_
+### colab artistico by gutix
 ────────────────────────────────────────
 ─────────────▄▄██████████▄▄─────────────
 ─────────────▀▀▀───██───▀▀▀─────────────
