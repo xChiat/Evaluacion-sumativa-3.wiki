@@ -1,1 +1,1 @@
-[![_Watch The World Burn_](https://i.pinimg.com/originals/9a/33/2e/9a332e070d246369272580248015ff13.jpg)](https://i.pinimg.com/originals/33/ce/05/33ce05139ef762c7d7329043a16bbf37.jpg)
+[![_Watch The World Burn_](https://i.pinimg.com/originals/33/ce/05/33ce05139ef762c7d7329043a16bbf37.jpg)
