@@ -2,7 +2,7 @@ Con la llegada de los refuersos de la republica federal argentina,
 llego el comandante conscripto joakin coveñas, el cual su mision era 
 _dar apollo moral._
 
-![la ultima batalla](https://pin.it/3JbgrCg)
+![la ultima batalla](https://www.pinterest.cl/pin/704320829252454785/)
 
 ## El Almuerso de los mil dias
 
